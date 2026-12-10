@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keeps API keys and secrets safe)
+.env
+.env.*
+
+# Logs and test outputs
+logs
+*.log
+npm-debug.log*
+coverage/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
